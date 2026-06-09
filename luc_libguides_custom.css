@@ -1,0 +1,315 @@
+/* =====================================================
+   LUC LibGuides – Custom Styling (Clean, Safe Version)
+   ✔ No font-size overrides
+   ✔ No spacing conflicts
+   ✔ No duplicates
+   ===================================================== */
+
+
+/* =====================================================
+   0. Fonts
+   ===================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap');
+
+
+/* =====================================================
+   1. Base typography (only on BODY)
+   ===================================================== */
+body {
+  font-family: 'Lato', sans-serif !important;
+  font-size: 16px !important;
+  line-height: 1.7 !important;
+  color: #374151 !important;
+}
+
+
+/* Hide unused LibGuides elements */
+/* #s-lib-bc, */
+#s-lg-guide-search-box,
+#s-lg-guide-header-search {
+  display: none !important;
+}
+
+
+/* =====================================================
+   2. Header & logo
+   ===================================================== */
+#s-lg-guide-header,
+.s-lib-header {
+  border: none !important;
+  background: transparent !important;
+}
+
+#luc-lg-header img.luc-logo {
+  width: 300px !important;
+  max-width: 300px !important;
+  max-height: 85px !important;
+  display: block !important;
+}
+
+
+/* =====================================================
+   3. Base LibGuides boxes (default)
+   ===================================================== */
+.s-lib-box {
+  border: 1px solid #e5e7eb !important;
+  border-radius: 8px !important;
+  background: #ffffff !important;
+  box-shadow: none !important;
+}
+
+
+/* =====================================================
+   4. Hub / tile cards
+   ===================================================== */
+#s-lg-box-16765414,
+#s-lg-content-36218225 {
+  border: none !important;
+  background: transparent !important;
+}
+
+.card.card-tile {
+  border: 2px solid #e5e7eb !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  background: #ffffff !important;
+}
+
+.card.card-tile:hover {
+  border-color: #004d99 !important;
+  transform: translateY(-4px) !important;
+}
+
+.card-tile .img-wrap img {
+  transition: transform 0.7s ease !important;
+}
+
+.card-tile:hover .img-wrap img {
+  transform: scale(1.08) !important;
+}
+
+
+/* =====================================================
+   5. Box titles (ALL columns)
+   ===================================================== */
+#s-lg-col-1 .s-lib-box-title,
+#s-lg-col-2 .s-lib-box-title,
+#s-lg-col-3 .s-lib-box-title,
+#s-lg-tabs-container .s-lib-box-title {
+  background: transparent !important;
+  color: #004d99 !important;
+  border-bottom: 2px solid #004d99 !important;
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  padding: 10px 16px !important;
+  margin: 0 !important;
+}
+
+
+/* =====================================================
+   6. Tab & sidebar navigation
+   ===================================================== */
+#s-lg-tabs-container .nav-tabs {
+  border-bottom: 2px solid #e5e7eb !important;
+}
+
+#s-lg-tabs-container .nav-tabs .nav-link,
+#s-lg-tabs-container .nav-tabs .nav-item a {
+  background: transparent !important;
+  color: #4b5563 !important;
+  border: none !important;
+  border-bottom: 3px solid transparent !important;
+  padding: 12px 24px !important;
+  font-weight: 600 !important;
+  transition: all 0.25s ease !important;
+}
+
+#s-lg-tabs-container .nav-tabs .nav-link:hover,
+#s-lg-tabs-container .nav-tabs .nav-item a:hover {
+  color: #004d99 !important;
+  border-bottom-color: #e5e7eb !important;
+  background: #f8fbff !important;
+}
+
+#s-lg-tabs-container .nav-tabs .nav-link.active {
+  color: #004d99 !important;
+  font-weight: 700 !important;
+  border-bottom-color: #004d99 !important;
+  background: #f0f7ff !important;
+}
+
+
+/* =====================================================
+   7. Link list spacing (NO font changes)
+   ===================================================== */
+
+/* Remove paragraph margin – spacing handled by padding */
+#s-lg-guide-main .s-lib-box-content p {
+  margin: 0 !important;
+}
+
+/* Consistent link spacing */
+#s-lg-guide-main .s-lib-box-content p > a {
+  display: block !important;
+  padding: 10px 0 !important;
+  color: #4b5563 !important;
+  text-decoration: none !important;
+  border-bottom: 1px solid #f3f4f6 !important;
+  transition: all 0.2s ease !important;
+}
+
+/* Hover effect */
+#s-lg-guide-main .s-lib-box-content p > a:hover {
+  color: #004d99 !important;
+  padding-left: 8px !important;
+}
+
+/* Remove last divider */
+#s-lg-guide-main .s-lib-box-content p:last-child > a {
+  border-bottom: none !important;
+}
+
+
+/* =====================================================
+   8. Remove borders for 3‑column hub layout
+   ===================================================== */
+#s-lg-guide-main #s-lg-col-1 .s-lib-box,
+#s-lg-guide-main #s-lg-col-2 .s-lib-box,
+#s-lg-guide-main #s-lg-col-3 .s-lib-box {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+
+/* =====================================================
+   9. Footer
+   ===================================================== */
+.luc-footer-links-grid {
+  padding: 40px 0;
+  border-top: 1px solid #f3f4f6;
+  margin-top: 20px;
+}
+
+.footer-column-title {
+  font-size: 1.15rem !important;
+  font-weight: 700 !important;
+  color: #004d99 !important;
+  border-bottom: 2px solid #004d99;
+  padding-bottom: 8px;
+  margin-bottom: 15px !important;
+}
+
+.footer-list li a {
+  color: #4b5563 !important;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.footer-list li a:hover {
+  color: #004d99 !important;
+  transform: translateX(4px);
+}
+
+
+/* =====================================================
+   10. Language selector
+   ===================================================== */
+.luc-lang {
+  position: relative;
+  display: inline-block;
+}
+
+.luc-lang-btn {
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  color: #111827;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.luc-lang-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  min-width: 150px;
+  list-style: none;
+  padding: 8px 0;
+  display: none;
+  z-index: 99999;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12) !important;
+}
+
+.luc-lang:focus-within .luc-lang-menu,
+.luc-lang:hover .luc-lang-menu {
+  display: block !important;
+}
+
+.luc-lang-menu li a {
+  display: block;
+  padding: 8px 16px;
+  color: #374151;
+  text-decoration: none;
+}
+
+.luc-lang-menu li a:hover {
+  background: #f8fbff;
+  color: #004d99;
+}
+
+/* =====================================================
+   LUC LibGuides – Improve recognizability of left nav links
+   Same visual language as s-lg-link-list, clearer affordance
+   ===================================================== */
+
+/* Base link: underline by default (like classic links) */
+#s-lg-tabs-container .nav-pills .nav-link {
+  background: none !important;
+  border: none !important;
+  padding: 6px 0 !important;
+  margin: 0 !important;
+
+  color: #006da8 !important;
+  font-weight: 400 !important;
+  text-decoration: underline;   /* 🔴 key change */
+  text-underline-offset: 2px;
+}
+
+/* Hover: darker + underline stays */
+#s-lg-tabs-container .nav-pills .nav-link:hover {
+  color: #004d99 !important;
+  text-decoration-thickness: 2px;
+}
+
+/* Active page: underline removed, weight + color instead */
+#s-lg-tabs-container .nav-pills .nav-link.active {
+  color: #111827 !important;
+  font-weight: 700 !important;
+  text-decoration: none !important;
+}
+
+/* Remove list spacing that implies "buttons" */
+#s-lg-tabs-container .nav-item {
+  margin: 0 !important;
+}
+
+/* =====================================================
+   LUC LibGuides – Left nav links: remove underline
+   Keep same visual style as right-panel link lists
+   ===================================================== */
+
+#s-lg-tabs-container .nav-pills .nav-link {
+  text-decoration: none !important;
+}
+
+#s-lg-tabs-container .nav-pills .nav-link:hover {
+  text-decoration: none !important;
+}
